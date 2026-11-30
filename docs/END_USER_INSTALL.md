@@ -122,3 +122,14 @@ Core. Te mostrará la cuenta GitHub asignada y te preguntará qué perfil de
 Chrome la tiene abierta. El agente preparará la conexión, la llave y los accesos;
 GitHub puede pedirte aprobar una invitación. No tendrás que reinstalar Panky
 ni escribir comandos o compartir claves en el chat.
+
+
+## Tus siguientes chats
+
+Al terminar, la instalación abre la aplicación desktop que elegiste y comprueba
+el primer chat y otro chat independiente con tu contexto de Panky.
+En Codex dentro de ChatGPT o en Antigravity, crea los chats desde el proyecto
+local de tu empresa. En Claude, usa una nueva sesión de Code con la misma carpeta
+local. Cada chat vuelve a cargar las instrucciones del Workspace y usa tu acceso
+vigente al Gateway. No necesitas reiniciar las aplicaciones ni pasar por VS Code.
+Si prefieres las extensiones de VS Code, indícalo durante la instalación.
