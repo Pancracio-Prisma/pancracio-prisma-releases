@@ -88,6 +88,13 @@ empresa.
 
 ## Novedades
 
+- **0.2.18:** Panky puede incorporar especialidades, como Finance, sin mezclar
+  las conexiones ni los datos de distintas empresas. El implementador autorizado
+  tiene un onboarding sencillo para preparar el piloto; los empleados siguen
+  trabajando normalmente. Las experiencias permanecen en la empresa y las
+  mejoras al producto requieren revisión. El flujo se probó de punta a punta,
+  incluida la publicación privada y recuperación de experiencias en GitHub.
+
 - **0.2.10:** las guías y los kits nuevos presentan Antigravity como la
   interfaz de Google para instalar y usar Panky.
 - **0.2.9:** al terminar una instalación, el agente abre Panky en una nueva
