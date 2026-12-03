@@ -88,6 +88,11 @@ empresa.
 
 ## Novedades
 
+- **0.2.19:** corrige la selección de la instalación al abrir un chat desde otra
+  carpeta. Distingue fallos del vínculo firmado y del perfil de Google sin
+  relajar permisos. Se verificó guardar una guía completa y recuperarla por
+  nombre desde otra sesión, además del upgrade firmado desde 0.2.18.
+
 - **0.2.18:** Panky puede incorporar especialidades, como Finance, sin mezclar
   las conexiones ni los datos de distintas empresas. El implementador autorizado
   tiene un onboarding sencillo para preparar el piloto; los empleados siguen
