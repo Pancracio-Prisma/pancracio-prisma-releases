@@ -88,6 +88,10 @@ empresa.
 
 ## Novedades
 
+- **0.2.20:** el paquete firmado permite reparar un anclaje de instalación
+  ausente aunque la versión ya esté actualizada, conservando datos e identidad.
+  Se probó la reparación sobre 0.2.19 y el upgrade posterior.
+
 - **0.2.19:** corrige la selección de la instalación al abrir un chat desde otra
   carpeta. Distingue fallos del vínculo firmado y del perfil de Google sin
   relajar permisos. Se verificó guardar una guía completa y recuperarla por
