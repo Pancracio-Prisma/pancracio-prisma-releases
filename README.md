@@ -88,6 +88,14 @@ empresa.
 
 ## Novedades
 
+- **0.2.21:** puedes actualizar una instalación con anclaje ausente desde
+  el canal firmado, sin volver a descargar el ZIP ni reinstalar. Panky conserva
+  tu identidad y contexto y detiene la operación si la confianza no coincide.
+  También completa las altas guiadas de departamentos, espacios, roles,
+  puestos, personas y recursos conectados, según los permisos de tu cuenta.
+  Se probó el ciclo de altas, retiros y revocación en una empresa real.
+  [Guía de actualización y recuperación](docs/AGENT_UPGRADE.md).
+
 - **0.2.20:** el paquete firmado permite reparar un anclaje de instalación
   ausente aunque la versión ya esté actualizada, conservando datos e identidad.
   Se probó la reparación sobre 0.2.19 y el upgrade posterior.
