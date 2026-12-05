@@ -88,6 +88,11 @@ empresa.
 
 ## Novedades
 
+- **0.2.29:** mejora la desinstalación. Si una app mantiene abierta la carpeta
+  de Panky, espera a que la libere y termina la limpieza automáticamente.
+  Confirma el resultado con un recibo y retira su propia carpeta temporal.
+  Conserva tu acceso a la empresa y los demás Pankys de la computadora.
+  Probado con un bloqueo real en Windows y con el paquete instalado en macOS.
 - **0.2.28:** mejora el cierre de la sincronización en Windows. El kit firmado
   se probó desde cero en una laptop real: un inicio de sesión de Google,
   diagnóstico correcto, saludo automático y un segundo chat en Codex Desktop
