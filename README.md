@@ -88,6 +88,21 @@ empresa.
 
 ## Novedades
 
+- **0.2.28:** mejora el cierre de la sincronización en Windows. El kit firmado
+  se probó desde cero en una laptop real: un inicio de sesión de Google,
+  diagnóstico correcto, saludo automático y un segundo chat en Codex Desktop
+  con acceso real a la información autorizada de la empresa.
+- **0.2.27:** permite continuar un alta interrumpida cuando ya se descargó
+  la estructura de la empresa, pero aún no se creó el contexto del usuario.
+- **0.2.26:** recupera el cierre de un chat de verificación lento sin repetir
+  las comprobaciones que ya terminaron correctamente.
+- **0.2.25:** encuentra las herramientas de Windows sin depender de cómo
+  se abrió el instalador y mejora el cierre del servicio de sincronización.
+- **0.2.24:** mejora los reintentos al preparar la sincronización y su acceso inicial.
+- **0.2.23:** permite retirar archivos de solo lectura al desinstalar esa copia de Panky.
+- **0.2.22:** comprueba que una conversación nueva de Codex Desktop conserve
+  el contexto y pueda consultar las herramientas autorizadas.
+
 - **0.2.21:** puedes actualizar una instalación con anclaje ausente desde
   el canal firmado, sin volver a descargar el ZIP ni reinstalar. Panky conserva
   tu identidad y contexto y detiene la operación si la confianza no coincide.
