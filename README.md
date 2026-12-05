@@ -88,6 +88,12 @@ empresa.
 
 ## Novedades
 
+- **0.2.31:** mejora la recuperación cuando Windows interrumpe el cierre
+  de la sincronización durante una actualización. Permite reintentar sin
+  dejar una carpeta incompleta que bloquee la versión nueva.
+- **0.2.30:** el proyecto de Codex Desktop en Windows toma el nombre de tu
+  asistente y tu empresa, por ejemplo «Nora - Empresa Ejemplo». También
+  corrige la entrega de avisos para sincronizar los cambios de contexto.
 - **0.2.29:** mejora la desinstalación. Si una app mantiene abierta la carpeta
   de Panky, espera a que la libere y termina la limpieza automáticamente.
   Confirma el resultado con un recibo y retira su propia carpeta temporal.
