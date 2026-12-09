@@ -88,6 +88,11 @@ empresa.
 
 ## Novedades
 
+- **0.2.34:** después de aprobar un alta, Panky espera a que quede activa antes
+  de continuar con los puestos o personas que dependen de ella. Si la publicación
+  tarda, conserva el avance para retomarlo sin repetir la solicitud ni pedirte
+  pasos técnicos. Mantiene las comprobaciones de permisos de tu empresa.
+
 - **0.2.33:** evita reinicios sin fin si desaparece la carpeta de una copia de
   Panky o falta un componente de sincronización. Limita los reintentos y permite
   recuperar esa copia sin afectar las demás. Probado con fallos, recuperación y
