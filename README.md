@@ -88,6 +88,11 @@ empresa.
 
 ## Novedades
 
+- **0.2.33:** evita reinicios sin fin si desaparece la carpeta de una copia de
+  Panky o falta un componente de sincronización. Limita los reintentos y permite
+  recuperar esa copia sin afectar las demás. Probado con fallos, recuperación y
+  limpieza en macOS y Windows.
+
 - **0.2.31:** mejora la recuperación cuando Windows interrumpe el cierre
   de la sincronización durante una actualización. Permite reintentar sin
   dejar una carpeta incompleta que bloquee la versión nueva.
