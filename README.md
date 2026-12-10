@@ -88,6 +88,13 @@ empresa.
 
 ## Novedades
 
+- **0.2.35:** las altas de puestos durante el POC ya no requieren aceptar a
+  mano cada invitación de GitHub. El servicio acepta solo el repositorio y
+  permiso aprobados por la empresa y comprueba el acceso antes de continuar.
+  Las demás invitaciones permanecen intactas. Requiere la configuración
+  correspondiente del servicio de la empresa; el usuario no necesita una
+  cuenta de GitHub en su computadora.
+
 - **0.2.34:** después de aprobar un alta, Panky espera a que quede activa antes
   de continuar con los puestos o personas que dependen de ella. Si la publicación
   tarda, conserva el avance para retomarlo sin repetir la solicitud ni pedirte
