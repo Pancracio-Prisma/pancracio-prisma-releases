@@ -88,6 +88,12 @@ empresa.
 
 ## Novedades
 
+- **0.2.40:** mejora la sincronización durante consultas lentas y se recupera
+  si Windows bloquea momentáneamente su archivo de salud. El diagnóstico ya
+  no indica éxito cuando el sincronizador está detenido. Probada en Acer
+  Windows con HQ real, actualización firmada, recuperación y permisos
+  conservados; también pasó las pruebas nativas de macOS.
+
 - **0.2.38:** las bajas revocan el acceso y limpian automáticamente los archivos
   de empresa, llaves y conexiones de esa copia. Si la computadora está
   desconectada o un archivo está ocupado, la limpieza se reintenta sin repetir
