@@ -88,6 +88,12 @@ empresa.
 
 ## Novedades
 
+- **0.2.36:** mejora las altas de puestos y personas, conserva las cuentas ya
+  registradas y permite que un puesto operativo supervise a otros cuando la
+  empresa lo autoriza. Corrige obstáculos de instalación en Windows y retoma
+  solicitudes ante interrupciones breves, sin duplicarlas. Validada en Windows
+  con el Gateway real, sincronización en marcha y contexto accesible.
+
 - **0.2.35:** las altas de puestos durante el POC ya no requieren aceptar a
   mano cada invitación de GitHub. El servicio acepta solo el repositorio y
   permiso aprobados por la empresa y comprueba el acceso antes de continuar.
