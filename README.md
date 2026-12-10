@@ -88,6 +88,12 @@ empresa.
 
 ## Novedades
 
+- **0.2.38:** las bajas revocan el acceso y limpian automáticamente los archivos
+  de empresa, llaves y conexiones de esa copia. Si la computadora está
+  desconectada o un archivo está ocupado, la limpieza se reintenta sin repetir
+  el proceso. Conserva Personal al retirar a una persona y respeta las otras
+  instalaciones. Probada en Mac y Windows y con el servicio real de HQ.
+
 - **0.2.36:** mejora las altas de puestos y personas, conserva las cuentas ya
   registradas y permite que un puesto operativo supervise a otros cuando la
   empresa lo autoriza. Corrige obstáculos de instalación en Windows y retoma
