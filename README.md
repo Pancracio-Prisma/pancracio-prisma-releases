@@ -7,7 +7,8 @@
 
 Panky es un asistente que recuerda el trabajo de una organización y ayuda a
 encontrar, actualizar y compartir lo que corresponde a cada persona. Puedes
-hablar con él desde Codex, Claude Code o Antigravity. El historial
+hablar con él desde Codex dentro de ChatGPT Desktop, Claude Desktop en modo
+Code o Antigravity. El historial
 de cada aplicación puede ser distinto; el contexto de trabajo publicado y tus
 permisos siguen siendo los mismos.
 
@@ -58,6 +59,12 @@ Necesitas Visual Studio Code, la interfaz de IA que prefieras y un plan que
 permita usar ese agente. Para el uso cotidiano, considera un plan de pago de
 entrada cercano a USD 20 al mes; los precios y límites dependen del proveedor.
 
+Al terminar, el instalador abre el primer chat en la aplicación elegida con
+un proyecto que lleva el nombre de tu asistente y tu empresa. Para los chats
+siguientes, abre ese mismo proyecto y crea allí una conversación. Puedes
+continuar desde otra aplicación con el mismo contexto autorizado, sin reinstalar
+ni repetir Google; el historial de mensajes de cada aplicación sigue separado.
+
 ## Las altas que puedes pedirle
 
 La preparación técnica ocurre una vez por empresa. Después, cada persona
@@ -87,6 +94,15 @@ desinstalación local de Panky es distinta de dar de baja a una persona en la
 empresa.
 
 ## Novedades
+
+- **0.2.44:** prepara el primer chat y los siguientes en Codex dentro de
+  ChatGPT Desktop o en Claude Desktop, con el espacio de tu empresa cargado.
+  Permite cambiar de aplicación conservando contexto y permisos. Mejora la
+  elección de la versión firmada al instalar y la limpieza de sesiones de
+  fondo propias al desinstalar en Windows. En macOS, el servicio aparece como
+  «Prisma · Sincronización de contexto». Probada mediante UI en ACER con
+  instalaciones frescas, chats nuevos, información real del Gateway, upgrade
+  desde 0.2.40 y desinstalación desde ambos proveedores.
 
 - **0.2.40:** mejora la sincronización durante consultas lentas y se recupera
   si Windows bloquea momentáneamente su archivo de salud. El diagnóstico ya
